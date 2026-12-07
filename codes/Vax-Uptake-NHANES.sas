@@ -566,7 +566,7 @@ table Hep_B_Vax*(riagendr edu income birthc health work raceEth) / chisq;
 run;  
 /*Frequency and two-sample t test p-value see table 1*/ 
 PROC TTEST DATA=MERGEDSET;
-class Hep_A_Vax;
+class Hep_B_Vax;
 var ridageyr;
 run;  
 
@@ -577,6 +577,6 @@ table HPV_Vax*(riagendr edu income birthc health work raceEth) / chisq;
 run;
 /*Frequency and two-sample t test p-value see table 1*/ 
 PROC TTEST DATA=MERGEDSET;
-class Hep_A_Vax;
+class HPV_Vax;
 var ridageyr;
 run; 
